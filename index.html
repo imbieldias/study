@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Study: questões para Recenseador do IBGE</title>
+<meta name="description" content="Banco de questões comentadas para o concurso de Recenseador do IBGE: prova completa com tempo e questões infinitas.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="marca/icone.svg">
+<link rel="preload" href="fontes/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+/* aplica o tema antes da primeira pintura */
+(function () {
+  var p = 'claro';
+  try { p = localStorage.getItem('questoes-tema') || p; } catch (e) {}
+  if (p === 'escuro' || (p === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.tema = 'escuro';
+})();
+</script>
+</head>
+<body>
+<div id="app"></div>
+
+<dialog id="modal" class="folha" aria-labelledby="modal-titulo">
+  <span class="alca" aria-hidden="true"></span>
+  <header class="folha-cabeca">
+    <button type="button" class="bt suave so-icone" id="modal-x" aria-label="Fechar"></button>
+    <h2 id="modal-titulo"></h2>
+  </header>
+  <div id="modal-corpo" class="folha-corpo"></div>
+  <footer id="modal-botoes" class="folha-rodape"></footer>
+</dialog>
+
+<noscript>Este site precisa do JavaScript ligado para mostrar as questões.</noscript>
+<script src="dados/textos.js"></script>
+<script src="dados/portugues.js"></script>
+<script src="dados/matematica.js"></script>
+<script src="dados/tecnicos.js"></script>
+<script src="marca.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
